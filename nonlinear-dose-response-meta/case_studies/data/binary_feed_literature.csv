@@ -1,0 +1,27 @@
+study,start,end,responders,n,drug,line,design,derivation,role
+KEYNOTE-010,1.0,50,40,400,pembrolizumab,2L+,RCT,current feed (Xu et al.),core
+KEYNOTE-010,50.0,100,86,290,pembrolizumab,2L+,RCT,current feed,core
+KEYNOTE-024,50.0,100,69,154,pembrolizumab,1L,RCT,current feed,core
+KEYNOTE-042,1.0,20,36,224,pembrolizumab,1L,RCT,current feed,core
+KEYNOTE-042,20.0,50,20,114,pembrolizumab,1L,RCT,current feed,core
+KEYNOTE-042,50.0,100,118,299,pembrolizumab,1L,RCT,current feed,core
+CheckMate 026,5.0,50,25,123,nivolumab,1L,RCT,current feed,core
+CheckMate 026,50.0,100,30,88,nivolumab,1L,RCT,current feed,core
+JAVELIN Lung 200,50.0,100,37,120,avelumab,2L,RCT,current feed,core
+EMPOWER-Lung 1,50.0,60,33,96,cemiplimab,1L,RCT,Ozguroglu 2023 Fig 3 (34%); total 132/284,new
+EMPOWER-Lung 1,60.0,90,39,89,cemiplimab,1L,RCT,Ozguroglu 2023 Fig 3 (44%); 43.8% in JTO OA01.05,new
+EMPOWER-Lung 1,90.0,100,60,99,cemiplimab,1L,RCT,Ozguroglu 2023 Fig 3 (61%); 60.6% in JTO OA01.05,new
+KEYNOTE-001 (1L),0.01,1,1,12,pembrolizumab,1L,phase 1,Hui 2017: 8.3% (1/12),new
+KEYNOTE-001 (1L),1.0,50,9,52,pembrolizumab,1L,phase 1,Hui 2017: 17.3% (9/52),new
+KEYNOTE-001 (1L),50.0,100,14,27,pembrolizumab,1L,phase 1,Hui 2017: 51.9% (14/27),new
+Aguilar 2019,50.0,75,23,75,pembrolizumab,1L,real-world,30.7% of 75,new_rw
+Aguilar 2019,75.0,90,12,32,pembrolizumab,1L,real-world,35/107 minus 23/75,new_rw
+Aguilar 2019,90.0,100,48,80,pembrolizumab,1L,real-world,60.0% of 80,new_rw
+Edahiro 2019,50.0,90,46,99,pembrolizumab,1L,real-world,46.5% (46/99),new_rw
+Edahiro 2019,90.0,100,29,50,pembrolizumab,1L,real-world,58.0% (29/50),new_rw
+Miyazaki 2026,1.0,50,41,111,pembrolizumab,1L,real-world,36.9% (41/111),new_rw
+Ricciuti 2024,50.0,90,107,319,pembrolizumab,1L,real-world,33.5% of 319,sens_ricciuti
+Ricciuti 2024,90.0,100,99,197,pembrolizumab,1L,real-world,50.3% of 197,sens_ricciuti
+KEYNOTE-042 China,1.0,20,6,27,pembrolizumab,1L,RCT,40/128 minus 34/101,sens_china
+KEYNOTE-042 China,20.0,50,5,29,pembrolizumab,1L,RCT,34/101 minus 29/72,sens_china
+KEYNOTE-042 China,50.0,100,29,72,pembrolizumab,1L,RCT,40.3% of 72,sens_china
